@@ -112,4 +112,4 @@ The test films a local page with known problems and checks the reading order, th
 
 ## License
 
-MIT
+MIT © [Suryansh Chaudhary](https://suryansh.work). More tools I build: [suryansh.work/projects](https://suryansh.work/projects).
